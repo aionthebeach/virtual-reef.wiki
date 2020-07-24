@@ -5,7 +5,7 @@
 * Laminaria farlowii
 * Feather boa
 * Sargassum horneri
-* Giant kelp
+* [Giant Kelp](https://github.com/aionthebeach/virtual-reef/wiki/Giant-Kelp)
 * Sargassum muticum
 * Undaria
 * Caulerpa
